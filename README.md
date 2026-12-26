@@ -99,7 +99,6 @@ Implemented in pure NumPy (without requiring `scikit-learn` C extensions):
 ```text
 ├── build_dataset.py                 # Cleans CSVs, computes sliding-window features, saves processed dataset
 ├── run_calibration.py               # Runs 20-subject LOSO experiment, saves summary CSV & plots
-├── make_pptx.py                     # Generates 12-slide PowerPoint presentation with speaker notes
 ├── calibration_summary.csv          # Aggregated LOSO results (Mean +/- SEM)
 ├── calibration_curve_rmse.png       # Central figure: Phase RMSE vs. N calibration strides
 ├── calibration_curve_stance.png     # By-product figure: Stance vs. Swing accuracy vs. N
